@@ -41,6 +41,3 @@
 
 ###
 
-<p data-importer="text" align="left">Oi meu nome é Murilo Vinícius sou estudante de T.I e quero ser Engenheiro de software</p>
-
-###
