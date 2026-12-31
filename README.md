@@ -1,23 +1,4 @@
-<h2 data-importer="text" align="left">Muito prazer meu nome é Murilo Vinícius👋</h2>
-
-- 🔭 Atualmente estou indo pro Segundo ano do Ensino médio junto com o curso de T.I
-- 🌱 Estou aprendendo python
-- 👯 Quero aprender mais pois sou iniciante na area
-- 📫 Contate-me no Email: techmurilov29@gmail.com
-- 😄 Pronouns: Ele/Dele
-
-
-###
-
-<img data-importer="image" align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDE0ZWgzMDYwYmRmdjV1dnAyaTc1ajN4dXR3aGZ6YXhpZzJycDhuaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/f5T1Wp8NZiz3tkM6mb/giphy.gif"  />
-
-###
-
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-</div>
+<h2 data-importer="text" align="left">Muito prazer meu nome é Murilo Vinícius🦉</h2>
 
 ###
 
@@ -30,13 +11,18 @@
 
 ###
 
-<div data-importer="socials" align="left">
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
 </div>
 
 ###
 
-<div data-importer="socials" align="left">
-</div>
+<img data-importer="image" align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmdkYWJlcWVlOGYwaTF1eDVoanFpd2o0ZGpqYjV0ZXY5dGlvc3d4YSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/M6dsKlaHuEbZvG2k30/giphy.gif"  />
 
 ###
 
+<p data-importer="text" align="left">🔭 Atualmente estou indo pro Segundo ano do Ensino médio junto com o curso de TI<br>🌱 Estou aprendendo Python<br>👯 Quero aprender mais pois sou iniciante na área<br>📫 Entre em contato comigo no Email: techmurilov29@gmail.com<br>😄 Pronomes: Ele/Dele</p>
+
+###
